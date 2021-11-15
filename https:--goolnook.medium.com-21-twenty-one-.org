@@ -1,0 +1,10 @@
+#+BEGIN_QUOTE````[[https://github.com/ethereum-lists/chains#evm-based-chains][EVM-based Chains]]
+
+[[https://github.com/ethereum-lists/chains#aggregation][การรวม]]
+
+[[https://github.com/ethereum-lists/chains#collision-management][การจัดการการชนกัน]]
+
+[[https://github.com/ethereum-lists/chains#usages][ประเพณี]]
+
+[[https://github.com/ethereum-lists/chains#example][ตัวอย่าง]]
+#+END_QUOTE
