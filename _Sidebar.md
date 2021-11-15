@@ -1,1 +1,1 @@
-# ## ### `[DAppNode](https://github.com/dappnode/DAppNode#dappnode)`
+[DAppNode](https://github.com/dappnode/DAppNode#dappnode)
